@@ -11,9 +11,9 @@ Wir teilen unser Wissen, weil es uns Freude macht und weil wir überzeugt sind: 
 
 ## Drei Beispiele
 
-- «Wir wollen unser Lager automatisieren und haben dafür eine Offerte bekommen.»
-- «Wie kann ich den Rekrutierungsprozess in unserem KMU verbessern?»
-- «Was sagt Hosang Consulting zum Lastenheft?»
+- «Ich möchte über mein Vorhaben sprechen.»
+- «Unser Projekt kommt nicht vom Fleck. Woran kann das liegen?»
+- «Wobei kannst du mir helfen?»
 
 ## Die Grenzen
 
