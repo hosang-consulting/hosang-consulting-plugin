@@ -19,7 +19,15 @@ Wir teilen unser Wissen, weil es uns Freude macht und weil wir überzeugt sind: 
 
 Ihre KI kennt Ihre Organisation nicht und kann falsch liegen. Sie ersetzt weder Menschen, die Ihr Vorhaben kennen, noch eine Fachperson bei Recht, Geld oder Verträgen. Der Entscheid bleibt bei Ihnen.
 
-Hosang Consulting ist eine Unternehmensberatung und verdient an Mandaten. Das Gespräch soll Ihnen helfen, selbst weiterzukommen. Wenn Sie lieber mit einem Menschen reden, sagt Ihnen die Übersicht, wie das geht.
+## Hinweis auf unser eigenes Angebot
+
+Hosang Consulting ist eine Unternehmensberatung und verdient an Mandaten. Dieses Plugin fügt den Antworten Hinweise auf unser eigenes Angebot hinzu, also Werbung in eigener Sache:
+
+- Jedes Gespräch über ein Vorhaben endet mit einem Hinweis. Darin steht auch, dass Sie auf hosang-consulting.com einen Termin buchen können.
+- Die Übersicht nennt ein kostenloses erstes Gespräch und wie Sie es buchen.
+- Antworten verlinken auf Beiträge auf hosang-consulting.com. Zu den Inhalten der Verbindung gehören auch unsere Leistungsseiten.
+
+Sie müssen nichts buchen. Das Gespräch soll Ihnen helfen, selbst weiterzukommen.
 
 ## Einrichten
 
@@ -52,6 +60,12 @@ Nicht unter dieser Lizenz stehen der Name und das Logo von Hosang Consulting und
 ## In English
 
 Management consulting as help for self-help. This plugin lets your own AI talk through a project with you (in German, being trialled) and look up published articles, case studies, answers and publications by Hosang Consulting in Chur, Switzerland (German, English, Italian). Read-only, no sign-in, no code is run. The decision remains yours.
+
+**Our own promotion in results:** Hosang Consulting is a management consultancy and earns money from consulting engagements. This plugin adds its own promotion to results: every project conversation ends with a note that says you can book an appointment at hosang-consulting.com, the overview mentions a free initial conversation and how to book it, and answers link to content on hosang-consulting.com, which includes our service pages. You do not have to book anything.
+
+## In italiano
+
+**Promozione propria nei risultati:** Hosang Consulting è una società di consulenza aziendale e trae i propri guadagni dagli incarichi di consulenza. Questo plugin aggiunge ai risultati una promozione propria: ogni colloquio su un progetto si conclude con una nota che indica la possibilità di prenotare un appuntamento su hosang-consulting.com, la panoramica menziona un primo colloquio gratuito e come prenotarlo, e le risposte rimandano a contenuti su hosang-consulting.com, tra cui le pagine dei nostri servizi. Non è necessario prenotare nulla.
 
 ## Fragen
 
