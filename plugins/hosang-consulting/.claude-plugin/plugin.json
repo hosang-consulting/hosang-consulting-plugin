@@ -1,0 +1,21 @@
+{
+  "name": "hosang-consulting",
+  "version": "0.4.0",
+  "displayName": "Hosang Consulting",
+  "description": "Unternehmensberatung als Hilfe zur Selbsthilfe: Projekte, Entscheide, Markt, Veränderung und KI, Führung.",
+  "author": {
+    "name": "Hosang Consulting GmbH",
+    "url": "https://hosang-consulting.com"
+  },
+  "homepage": "https://hosang-consulting.com/mcp-schnittstelle",
+  "privacyPolicyUrl": "https://hosang-consulting.com/datenschutz",
+  "keywords": [
+    "unternehmensberatung",
+    "projektmanagement",
+    "entscheidung",
+    "digitalisierung",
+    "fuehrung"
+  ],
+  "license": "CC-BY-ND-4.0",
+  "icon": ".claude-plugin/icon.png"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hosang-consulting": {
+      "type": "http",
+      "url": "https://hosang-consulting.com/api/mcp-katalog"
+    }
+  }
+}

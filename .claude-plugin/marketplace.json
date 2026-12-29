@@ -1,0 +1,15 @@
+{
+  "name": "hosang-consulting-plugin",
+  "owner": {
+    "name": "Hosang Consulting GmbH",
+    "email": "office@hosang-consulting.com"
+  },
+  "plugins": [
+    {
+      "name": "hosang-consulting",
+      "source": "./plugins/hosang-consulting",
+      "description": "Unternehmensberatung als Hilfe zur Selbsthilfe: Projekte, Entscheide, Markt, Veränderung und KI, Führung."
+    }
+  ],
+  "description": "Plugin von Hosang Consulting, Chur, für Claude."
+}
