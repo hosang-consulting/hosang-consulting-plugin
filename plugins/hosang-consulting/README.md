@@ -28,7 +28,7 @@ In Claude das Plugin hinzufügen und einmal verbinden. Bevor Claude zum ersten M
 In Claude Code:
 
 ```
-/plugin install hosang-consulting --marketplace andreashosang2019-ai/hosang-consulting-plugin
+/plugin install hosang-consulting --marketplace hosang-consulting/hosang-consulting-plugin
 ```
 
 ## Was dieses Plugin enthält
